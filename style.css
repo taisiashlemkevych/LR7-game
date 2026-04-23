@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+#game {
+  margin-top: 50px;
+}
+
+#enemy {
+  width: 200px;
+  cursor: pointer;
+  animation: fade 0.5s;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: scale(.9); }
+  to { opacity: 1; transform: scale(1); }
+}
